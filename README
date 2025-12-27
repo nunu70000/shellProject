@@ -1,0 +1,13 @@
+/* Project III: My Shell */
+Author: Jonathan Colon (jc3132)
+
+Program usage: There are three modes.
+
+./mysh                      (interactive mode)
+./mysh [file]               (batch mode with file)
+cat [file] | ./mysh         (batch mode without file)
+
+For this project, I have made comprehensive testing scripts in the test_scripts folder. Each script has relevant comments pertaining to what they test.
+These scripts were invaluable to the development process as they had helped me both when developing features and regression testing.
+
+To use the scripts, they are as simple as running ./mysh test_scripts/<script>
